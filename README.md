@@ -121,3 +121,5 @@ DeskBridgeは同じLAN内のPC向けです。在宅勤務では、手元にあ�
 [お問い合わせ](https://deskhero.jp/deskbridge/contact/) | [利用規約](https://deskhero.jp/deskbridge/terms/) | [プライバシーポリシー](https://deskhero.jp/deskbridge/privacy/) | [特定商取引法に基づく表記](https://deskhero.jp/deskbridge/legal/)
 
 このリポジトリはDeskBridgeの公開配布とリリース案内用です。ソースコードの公開リポジトリではありません。
+
+[試用中に困った場合の相談先・伝える項目 / Support in English](SUPPORT.md)

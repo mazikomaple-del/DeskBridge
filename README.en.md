@@ -108,3 +108,5 @@ The purchase page, legal terms and contact form are currently in Japanese. Check
 [Product facts, English screenshot and review downloads for editors](MEDIA-KIT.md)
 
 Published by the developer and seller, DeskHero. This repository distributes release binaries and product information; it is not an open-source code repository.
+
+[Need help during the trial? English form-label guide and a short problem-report checklist](SUPPORT.md)
