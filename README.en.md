@@ -49,6 +49,18 @@ For the ZIP package, extract it and run `DeskBridge.App.exe`. For the installer,
 
 **Before installing:** Home is for trusted private networks, not public Wi-Fi or sensitive environments. Work Lite does not bypass company restrictions; get IT approval first. Downloads are currently unsigned and may trigger Windows warnings. Verify the source and checksums; do not disable security protections to run the software.
 
+### Alternative Home download: Vector
+
+[Get the Home 1.0.173 ZIP from Vector](https://www.vector.co.jp/download/file/winnt/net/fh793402.html) (Japanese download page). The app files match the official Home package; this ZIP adds three documents, including Japanese and English setup notes. Its archive hash differs from the official-site ZIP, so use the Vector-specific SHA-256 below. For Work Lite, use DeskHero or GitHub Releases above.
+
+The same 30-day trial applies, with no card required. The app has an English interface; checkout, terms and the contact form are Japanese. This is still an unsigned app: downloading through Vector does not remove Windows warnings or Smart App Control blocks. Keep protection enabled.
+
+Vector Home 1.0.173 ZIP SHA-256:
+
+```text
+77332afd157dd1bb4afae86f0541fb71bdca46e0336efd2e02e21a95407fa7ba
+```
+
 ## First connection: from two PCs to one mouse
 
 [Choose the main PC and learn how to return](https://deskhero.jp/deskbridge/en/#main-pc-control). Start shared input from the PC connected to your preferred keyboard and mouse. A secondary PC's own mouse cannot control the main PC. The guide covers the Flow setting, return edge and switching shortcut.
