@@ -2,6 +2,10 @@
 
 **[English: Download, features & pricing](README.en.md)** | [30日間無料でダウンロード](https://deskhero.jp/deskbridge/safe-download/?utm_source=github&utm_medium=readme&utm_campaign=top_download)
 
+ノートPCのメモから「打ち合わせ 15:00」をコピーして、隣のデスクトップPCの予定欄に貼り付ける。マウスを持ち替えずに2台を行き来する操作イメージを、[公式サイトの「22秒で見る」](https://deskhero.jp/deskbridge/?utm_source=github&utm_medium=readme&utm_campaign=meeting_demo#top)で紹介しています。
+
+同じLAN内のWindows PCが対象です。30日間の無料体験にカード登録は不要です。会社PCで試す前に、勤務先の許可をご確認ください。
+
 ![DeskBridgeの実際のFlow画面。PCカードを画面の配置に合わせて並べます。](https://deskhero.jp/deskbridge/assets/deskbridge-flow-real.png)
 
 実際の日本語画面です（撮影版v1.0.160、公式サイトの配布版v1.0.173）。2台のPCカードを上下に配置した例です。通常はそれぞれの画面を見ながら操作先を切り替え、必要なときはPCカードのダブルクリックで相手の画面を開けます。

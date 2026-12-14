@@ -6,6 +6,10 @@
 
 DeskBridge shares your keyboard, mouse and clipboard between Windows PCs on the same local network. Keep a work laptop and personal desktop side by side, or switch between your main PC and a second machine without changing input devices.
 
+Copy a meeting time from a note on your laptop, then paste it into your desktop calendar without switching keyboards. [Watch the 22-second illustrated demo with English subtitles](https://deskhero.jp/deskbridge/en/?utm_source=github&utm_medium=readme&utm_campaign=meeting_demo#demo).
+
+Try it free for 30 days without a card. Get IT approval before using a work PC. The app supports English; checkout, terms and the contact form are in Japanese.
+
 ![DeskBridge in English: actual Flow view showing two connected PCs](https://deskhero.jp/deskbridge/assets/deskbridge-flow-en.png)
 
 Actual v1.0.160 screenshot with the English interface. The current official-site download is v1.0.173; the screenshot is not from that version.
