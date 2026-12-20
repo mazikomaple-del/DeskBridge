@@ -73,8 +73,8 @@ Start with a simple test: copy a short sentence from your desktop into Notepad o
 
 1. **Choose your main PC.** Use the PC with your usual keyboard and mouse attached. Both PCs still need their own screens.
 2. **Run DeskBridge on both PCs.** Use the same edition (Home with Home, or Work Lite with Work Lite) on the same trusted LAN. Select English in App settings. For a company PC, get IT approval before installing.
-3. **Connect the right pair.** Use the same connection group, check the other PC's identity and verify the matching code before accepting a pairing prompt.
-4. **Match your desk in Flow.** Select your main PC's card and choose **Set as main PC**. Place the second PC's card to the right, left, above or below it to match your desk. Wait until connected.
+3. **Pair the PCs.** Check that both PCs use the same connection group. On your main PC, click the other PC's card once in Flow and choose **Set up connection**. Check the PC names and compare the six digits on both screens. Only approve a request you started. If everything matches, select **Approve and connect** on the other PC. [See the steps from pairing to moving the mouse back](https://deskhero.jp/deskbridge/en/?utm_source=github&utm_medium=readme&utm_campaign=pairing_steps#first-connection).
+4. **Match your desk in Flow.** Once the other PC shows **Connected**, select your main PC's card and choose **Set as main PC**. Place the second PC's card to the right, left, above or below it to match your desk.
 5. **Switch and paste.** Enable clipboard sharing on both PCs. Copy a harmless sentence with Ctrl+C, move to the screen edge toward the other PC, click its Notepad window, wait for clipboard sharing, then press Ctrl+V. If the Ctrl-only edge setting is enabled, hold Ctrl while crossing the edge and release it after switching.
 
 **Need to return?** While controlling the other PC, press Pause or Ctrl+Alt+Backspace to return control locally. If sharing is paused, check Game mode and the input/clipboard sharing settings. Test text first; file and folder transfer is Home-only. Do not use passwords or confidential work material for the test.
