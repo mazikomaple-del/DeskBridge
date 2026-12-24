@@ -8,21 +8,21 @@
 
 ![DeskBridgeの実際のFlow画面。PCカードを画面の配置に合わせて並べます。](https://deskhero.jp/deskbridge/assets/deskbridge-flow-real.png)
 
-実際の日本語画面です（撮影版v1.0.160、公式サイトの配布版v1.0.173）。2台のPCカードを上下に配置した例です。通常はそれぞれの画面を見ながら操作先を切り替え、必要なときはPCカードのダブルクリックで相手の画面を開けます。
+実際の日本語画面です（撮影版v1.0.160、公式サイトの配布版v1.0.174）。2台のPCカードを上下に配置した例です。通常はそれぞれの画面を見ながら操作先を切り替え、必要なときはPCカードのダブルクリックで相手の画面を開けます。
 
 DeskBridgeは、在宅勤務で手元にある自宅PCと会社支給PC、または複数台のWindows PCを、1組のマウスとキーボードで操作するためのソフトウェアです。
 
 PCごとにマウスとキーボードを持ち替える必要はありません。画面端またはショートカットで操作先を切り替え、テキストや画像を同じLAN内で共有できます。Home版ではファイル・フォルダも転送できます。
 
-[公式サイトから1.0.173をダウンロード](https://deskhero.jp/deskbridge/safe-download/?utm_source=github&utm_medium=readme&utm_campaign=release_173_20261117)：ゲームモードはFlowのメインPCで切り替え、サブPCでは状態を表示します。ONの間も接続は維持し、切断中に変わった設定は再接続時に反映します。**全PCを同じエディションの1.0.173にそろえてください。1.0.169未満からは再ペアリングが必要です。** 初回は信頼できる同じLANで両PCの確認番号を直接確認して承認します。
+[公式サイトから1.0.174をダウンロード](https://deskhero.jp/deskbridge/safe-download/?utm_source=github&utm_medium=readme&utm_campaign=release_174_20261224)：Ctrlキーを押している間だけ切り替える設定で、キーを離した後に画面端で別のPCへ移ってしまう問題を修正しました。通信が混み合ったときにマウス移動の送信待ちで切断が続く問題にも対処しました。リモート画面は古い映像を順に表示せず、最新の映像を優先します。目標は最大30fpsで、実際の速度は環境によって変わります。**全PCを同じエディションの1.0.174にそろえてください。1.0.169未満からは再ペアリングが必要です。** 初回は信頼できる同じLANで両PCの確認番号を直接確認して承認します。
 
-[GitHub Releases 1.0.173](https://github.com/mazikomaple-del/DeskBridge/releases/tag/v1.0.173)でも公式サイトと同じファイルを配布しています。330件の自動テストと画面・通信の検証165項目、両版のビルドを確認しました。実機2台の操作と実際の上書き更新・再起動は未検証です。未署名のためWindowsの警告・ブロックは残ります。保護機能は無効にしないでください。[更新内容と検証範囲](https://deskhero.jp/deskbridge/safe-download/#release-update)
+[GitHub Releases 1.0.174](https://github.com/mazikomaple-del/DeskBridge/releases/tag/v1.0.174)でも公式サイトと同じファイルを配布しています。350件の自動テストと画面・通信の検証175項目、両版のビルドを確認しました。実機2台の操作と実際の上書き更新・再起動は未検証です。未署名のためWindowsの警告・ブロックは残ります。保護機能は無効にしないでください。[更新内容と検証範囲](https://deskhero.jp/deskbridge/safe-download/#release-update)
 
 UAC確認画面は、そのPCで直接操作する必要があります。PCごとの接続状態表示と4言語の初回ガイドも利用できます。DB3ライセンスをお使いの場合、更新後の初回起動時はインターネットへ接続してください。
 
 ### VectorからHome版をダウンロード
 
-[VectorのHome 1.0.173 ZIP配布ページ](https://www.vector.co.jp/download/file/winnt/net/fh793402.html)も利用できます。公式Home版と同じアプリに、日本語・英語の案内など3文書を追加したZIPです。ZIP全体のハッシュは公式配布版と異なるため、確認には下記のVector版SHA-256をお使いください。Work Lite版は公式サイトまたはGitHub Releasesからお選びください。
+[VectorのHome 1.0.173 ZIP配布ページ](https://www.vector.co.jp/download/file/winnt/net/fh793402.html)は旧版です。公式Home 1.0.173と同じアプリに、日本語・英語の案内など3文書を追加したZIPです。ZIP全体のハッシュは公式配布版と異なるため、確認には下記のVector版SHA-256をお使いください。Work Lite版は公式サイトまたはGitHub Releasesからお選びください。
 
 30日間無料・カード登録不要の条件は同じです。Vector版も未署名のため、配布元を変えてもWindowsの警告やSmart App Controlのブロックは解消しません。保護機能は無効にしないでください。
 

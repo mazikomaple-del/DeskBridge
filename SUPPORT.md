@@ -37,7 +37,7 @@ For an installation or update problem, also include the downloaded file name and
 
 ## Where to Start
 
-- **Windows blocks installation, launch or update:** [English startup checks](https://deskhero.jp/deskbridge/en/#startup-help). Keep Windows protection enabled and do not add exclusions. The standalone downloads are unsigned as of 1.0.173. A matching SHA-256 checks the file against the published release; it does not make the app signed or remove Smart App Control blocks. Ask IT before installing on a company PC.
+- **Windows blocks installation, launch or update:** [English startup checks](https://deskhero.jp/deskbridge/en/#startup-help). Keep Windows protection enabled and do not add exclusions. The standalone downloads are unsigned as of 1.0.174. A matching SHA-256 checks the file against the published release; it does not make the app signed or remove Smart App Control blocks. Ask IT before installing on a company PC.
 - **A PC is visible but switching does not work, or you cannot return:** [Choose the main PC and check the return shortcut](https://deskhero.jp/deskbridge/en/#main-pc-control). Shared input starts from the main PC's mouse and keyboard. A secondary PC's own mouse works locally, not as a controller for the main PC.
 - **Connected, but sharing is paused:** [Game mode and version guidance](https://deskhero.jp/deskbridge/en/#release-update). Change Game mode on the main PC in Flow. Use the same edition and version on every participating PC.
 - **Plan labels, applying a purchased key or a missing key:** [English purchase guide](https://deskhero.jp/deskbridge/en/#purchase-help), then the private contact form if needed. Do not publish the key or order details.

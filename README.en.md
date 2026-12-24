@@ -12,7 +12,7 @@ Try it free for 30 days without a card. Get IT approval before using a work PC. 
 
 ![DeskBridge in English: actual Flow view showing two connected PCs](https://deskhero.jp/deskbridge/assets/deskbridge-flow-en.png)
 
-Actual v1.0.160 screenshot with the English interface. The current official-site download is v1.0.173; the screenshot is not from that version.
+Actual v1.0.160 screenshot with the English interface. The current official-site download is v1.0.174; the screenshot is not from that version.
 
 ## What it does
 
@@ -23,7 +23,7 @@ Actual v1.0.160 screenshot with the English interface. The current official-site
 
 This is **same-LAN input sharing**, with optional remote viewing by double-clicking a PC card. UAC consent screens still require direct input on the PC showing the prompt. It does not provide access over the internet.
 
-Version 1.0.173: Switch game mode on the main PC in Flow. Other PCs show its state. Connections stay active while sharing is paused, and a paired PC picks up changes it missed when it reconnects. **Use the same edition of 1.0.173 on every PC.** Both edition builds, 330 automated tests and 165 UI and communication checks passed. Actual two-PC operation and an overwrite/install/UAC/restart cycle were not tested. These are unsigned downloads; Windows warnings and protection blocks can remain. Keep protection enabled. [Release notes](https://deskhero.jp/deskbridge/en/#release-update).
+Version 1.0.174: When Flow requires Ctrl, moving to the screen edge after releasing Ctrl should no longer switch PCs. We also addressed repeated disconnects caused by mouse movements waiting to be sent on a busy network. Remote view now prioritizes the newest frame and targets up to 30 fps. Actual performance depends on your PCs and network. **Use the same edition of 1.0.174 on every PC.** Both edition builds, 350 automated tests and 175 UI and communication checks passed. Actual two-PC operation and an overwrite/install/UAC/restart cycle were not tested. These are unsigned downloads; Windows warnings and protection blocks can remain. Keep protection enabled. [Release notes](https://deskhero.jp/deskbridge/en/#release-update).
 
 ## Download
 
@@ -36,9 +36,9 @@ Version 1.0.173: Switch game mode on the main PC in Flow. Other PCs show its sta
 
 **Not sure which edition to choose?** [See Home vs Work Lite with actual screenshots](https://note.com/hal_mei/n/n90bb7be20117). This free guide is by DeskHero, the developer and seller; screenshots are from v1.0.160, not the current release. It covers the ZIP/EXE permission difference and a short test before buying. The app and product page support English; checkout, terms and the contact form are currently Japanese.
 
-### Download v1.0.173 for Windows
+### Download v1.0.174 for Windows
 
-Install the same edition of v1.0.173 on both PCs. The links below download from DeskHero; [GitHub Releases](https://github.com/mazikomaple-del/DeskBridge/releases/tag/v1.0.173) provides the same files. No account or card is needed for the 30-day trial. If upgrading from a version below 1.0.169, pair the PCs again.
+Install the same edition of v1.0.174 on both PCs. The links below download from DeskHero; [GitHub Releases](https://github.com/mazikomaple-del/DeskBridge/releases/tag/v1.0.174) provides the same files. No account or card is needed for the 30-day trial. If upgrading from a version below 1.0.169, pair the PCs again.
 
 | Edition | ZIP package | EXE installer |
 | --- | --- | --- |
@@ -55,7 +55,7 @@ For the ZIP package, extract it and run `DeskBridge.App.exe`. For the installer,
 
 ### Alternative Home download: Vector
 
-[Get the Home 1.0.173 ZIP from Vector](https://www.vector.co.jp/download/file/winnt/net/fh793402.html) (Japanese download page). The app files match the official Home package; this ZIP adds three documents, including Japanese and English setup notes. Its archive hash differs from the official-site ZIP, so use the Vector-specific SHA-256 below. For Work Lite, use DeskHero or GitHub Releases above.
+[Get the Home 1.0.173 ZIP from Vector](https://www.vector.co.jp/download/file/winnt/net/fh793402.html) (previous version, Japanese download page). The app files match the official Home 1.0.173 package; this ZIP adds three documents, including Japanese and English setup notes. Its archive hash differs from the official-site ZIP, so use the Vector-specific SHA-256 below. For Work Lite, use DeskHero or GitHub Releases above.
 
 The same 30-day trial applies, with no card required. The app has an English interface; checkout, terms and the contact form are Japanese. This is still an unsigned app: downloading through Vector does not remove Windows warnings or Smart App Control blocks. Keep protection enabled.
 
