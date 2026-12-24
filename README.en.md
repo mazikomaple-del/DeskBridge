@@ -101,9 +101,9 @@ For the two-PC setup, [choose Home or Work Lite and try it for 30 days without a
 
 Try for **30 days without a card**. The trial does not automatically turn into a paid subscription. Continued use requires a license after the trial ends.
 
-**Home / Work Lite vs Pro.** Home and Work Lite are app editions; Pro is the paid license for continued use after the trial. Keep the app you tested: there is no separate Pro app to install. Buying a license does not add file or folder transfer to Work Lite.
+**Do I need to install a separate Pro app?** No. Keep the edition you tried, Home or Work Lite. Pro is the paid license that lets you keep using it after the trial. It does not add file or folder transfer to Work Lite.
 
-On each PC you want to use, open **License**, enter your key, and select **Apply license** while connected to the internet. One license covers up to four PCs used by the same person, not four people. [Read the English purchase and license-key guide](https://deskhero.jp/deskbridge/en/#purchase-help). Checkout, legal terms and the contact form are in Japanese; payment is in Japanese yen.
+**Do I need two licenses for a laptop and a desktop?** One license covers both if you manage them and use them yourself. On each PC, open **License**, enter your key in **License key** and select **Apply license** while online. [Check prices and renewal terms in English](https://deskhero.jp/deskbridge/en/?utm_source=github&utm_medium=readme&utm_campaign=trial_license#pricing). Checkout, legal terms and the contact form are in Japanese. You pay in Japanese yen.
 
 Before buying, use the no-card trial to test switching to the other PC and back, and copying harmless text. A paid license does not remove Windows warnings or Smart App Control blocks. Keep security protections enabled and confirm that the app works on your PCs first.
 

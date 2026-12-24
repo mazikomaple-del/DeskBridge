@@ -47,9 +47,9 @@ Vector Home 1.0.173 ZIP SHA-256:
 
 ## 料金
 
-**Home・Work LiteとProの違い**：HomeとWork Liteはアプリの種類、Proは30日間の試用後も使い続けるための有料ライセンスです。別の「Proアプリ」を入れ直す必要はなく、購入してもWork Liteにファイル・フォルダー転送は追加されません。
+**[Home・Work LiteとProの違い](https://deskhero.jp/deskbridge/purchase/#edition-license)**：HomeとWork Liteはアプリの種類、Proは30日間の試用後も使い続けるための有料ライセンスです。別の「Proアプリ」を入れ直す必要はなく、購入してもWork Liteにファイル・フォルダー転送は追加されません。
 
-購入後は、利用する各PCの「ライセンス」でキーを入力し、「認証を反映」を選びます。認証にはインターネット接続が必要です。1ライセンスは同じ利用者のPC4台までで、4人分ではありません。[版・ライセンスの違いと購入後の手順](https://deskhero.jp/deskbridge/purchase/#edition-license)をご確認ください。
+**ノートPCとデスクトップで、2台分の購入が必要ですか？** どちらもご自身で管理し、お一人で使うなら、1ライセンスで足ります。購入後は両方のPCで「ライセンス」を開き、「ライセンスキー」を入力して「認証を反映」を選びます。認証にはインターネット接続が必要です。[試用したアプリにキーを適用する手順](https://deskhero.jp/deskbridge/purchase/#trial-to-license)
 
 まずはカード登録不要の30日間で、使いたい2台のPCの往復操作やコピー・貼り付けをお試しください。購入によってWindowsの警告やSmart App Controlのブロックが解消するわけではありません。保護機能を無効にせず、動作を確認してからご検討ください。
 
